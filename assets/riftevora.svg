@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="288" viewBox="0 0 600 288" role="img" aria-labelledby="t d">
+<title id="t">Riftevora (v3.1.0) — League Artwork &amp; Mod Manager</title>
+<desc id="d">A free Windows companion for browsing official League of Legends artwork, comparing skins, and managing community mod packages.</desc>
+<defs>
+  <linearGradient id="rf_title" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#3B8AFF"/>
+    <stop offset="12%" stop-color="#0A5CE8"/>
+    <stop offset="55%" stop-color="#0050DF"/>
+    <stop offset="88%" stop-color="#0044C6"/>
+    <stop offset="100%" stop-color="#003399"/>
+  </linearGradient>
+  <linearGradient id="rf_btn_blue" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#6EB0FF"/>
+    <stop offset="50%" stop-color="#1E6BF2"/>
+    <stop offset="100%" stop-color="#0B44B8"/>
+  </linearGradient>
+  <linearGradient id="rf_btn_red" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF9B85"/>
+    <stop offset="48%" stop-color="#E54328"/>
+    <stop offset="100%" stop-color="#B01D0B"/>
+  </linearGradient>
+  <linearGradient id="rf_xpbtn" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFFFFF"/>
+    <stop offset="55%" stop-color="#F2F0E8"/>
+    <stop offset="100%" stop-color="#D9D5C5"/>
+  </linearGradient>
+</defs>
+<g shape-rendering="crispEdges">
+  <rect x="8" y="10" width="586" height="274" fill="#00143D" fill-opacity="0.34"/>
+  <rect x="8" y="4" width="578" height="276" fill="#0044C6"/>
+  <rect x="6" y="6" width="582" height="274" fill="#0044C6"/>
+  <rect x="4" y="8" width="586" height="272" fill="#0044C6"/>
+  <rect x="6" y="6" width="582" height="273" fill="#0A5CE8"/>
+  <rect x="8" y="5" width="578" height="2" fill="#82C0FF"/>
+  <rect x="8" y="6" width="578" height="2" fill="url(#rf_title)"/>
+  <rect x="6" y="8" width="582" height="26" fill="url(#rf_title)"/>
+  <rect x="7" y="34" width="580" height="243" fill="#ECE9D8"/>
+  <rect x="7" y="34" width="580" height="1" fill="#002D8A"/>
+  <rect x="516" y="9" width="20" height="20" fill="#FFFFFF"/>
+  <rect x="517" y="10" width="18" height="18" fill="url(#rf_btn_blue)"/>
+  <rect x="521" y="22" width="8" height="3" fill="#FFFFFF"/>
+  <rect x="540" y="9" width="20" height="20" fill="#FFFFFF"/>
+  <rect x="541" y="10" width="18" height="18" fill="url(#rf_btn_blue)"/>
+  <rect x="544" y="13" width="12" height="3" fill="#FFFFFF"/>
+  <rect x="544" y="16" width="2" height="8" fill="#FFFFFF"/>
+  <rect x="554" y="16" width="2" height="8" fill="#FFFFFF"/>
+  <rect x="544" y="23" width="12" height="2" fill="#FFFFFF"/>
+  <rect x="564" y="9" width="20" height="20" fill="#FFFFFF"/>
+  <rect x="565" y="10" width="18" height="18" fill="url(#rf_btn_red)"/>
+  <rect x="569" y="14" width="2" height="2" fill="#FFFFFF"/><rect x="576" y="14" width="2" height="2" fill="#FFFFFF"/><rect x="570" y="15" width="2" height="2" fill="#FFFFFF"/><rect x="575" y="15" width="2" height="2" fill="#FFFFFF"/><rect x="571" y="16" width="2" height="2" fill="#FFFFFF"/><rect x="574" y="16" width="2" height="2" fill="#FFFFFF"/><rect x="572" y="17" width="2" height="2" fill="#FFFFFF"/><rect x="573" y="17" width="2" height="2" fill="#FFFFFF"/><rect x="573" y="18" width="2" height="2" fill="#FFFFFF"/><rect x="572" y="18" width="2" height="2" fill="#FFFFFF"/><rect x="574" y="19" width="2" height="2" fill="#FFFFFF"/><rect x="571" y="19" width="2" height="2" fill="#FFFFFF"/><rect x="575" y="20" width="2" height="2" fill="#FFFFFF"/><rect x="570" y="20" width="2" height="2" fill="#FFFFFF"/><rect x="576" y="21" width="2" height="2" fill="#FFFFFF"/><rect x="569" y="21" width="2" height="2" fill="#FFFFFF"/>
+</g>
+<g shape-rendering="crispEdges"><rect x="18" y="11" width="2" height="1" fill="#1E293B"/><rect x="24" y="11" width="2" height="1" fill="#1E293B"/><rect x="17" y="12" width="1" height="1" fill="#1E293B"/><rect x="18" y="12" width="2" height="1" fill="#FACC15"/><rect x="20" y="12" width="1" height="1" fill="#1E293B"/><rect x="23" y="12" width="1" height="1" fill="#1E293B"/><rect x="24" y="12" width="2" height="1" fill="#FACC15"/><rect x="26" y="12" width="1" height="1" fill="#1E293B"/><rect x="16" y="13" width="1" height="1" fill="#1E293B"/><rect x="17" y="13" width="4" height="1" fill="#FACC15"/><rect x="21" y="13" width="2" height="1" fill="#1E293B"/><rect x="23" y="13" width="4" height="1" fill="#FACC15"/><rect x="27" y="13" width="1" height="1" fill="#1E293B"/><rect x="15" y="14" width="1" height="1" fill="#1E293B"/><rect x="16" y="14" width="12" height="1" fill="#FACC15"/><rect x="28" y="14" width="1" height="1" fill="#1E293B"/><rect x="15" y="15" width="1" height="1" fill="#1E293B"/><rect x="16" y="15" width="1" height="1" fill="#FACC15"/><rect x="17" y="15" width="1" height="1" fill="#EF4444"/><rect x="18" y="15" width="2" height="1" fill="#FACC15"/><rect x="20" y="15" width="1" height="1" fill="#38BDF8"/><rect x="21" y="15" width="2" height="1" fill="#FACC15"/><rect x="23" y="15" width="1" height="1" fill="#38BDF8"/><rect x="24" y="15" width="2" height="1" fill="#FACC15"/><rect x="26" y="15" width="1" height="1" fill="#EF4444"/><rect x="27" y="15" width="1" height="1" fill="#FACC15"/><rect x="28" y="15" width="1" height="1" fill="#1E293B"/><rect x="15" y="16" width="1" height="1" fill="#1E293B"/><rect x="16" y="16" width="12" height="1" fill="#FACC15"/><rect x="28" y="16" width="1" height="1" fill="#1E293B"/><rect x="16" y="17" width="1" height="1" fill="#1E293B"/><rect x="17" y="17" width="10" height="1" fill="#FEF08A"/><rect x="27" y="17" width="1" height="1" fill="#1E293B"/><rect x="16" y="18" width="1" height="1" fill="#1E293B"/><rect x="17" y="18" width="10" height="1" fill="#CA8A04"/><rect x="27" y="18" width="1" height="1" fill="#1E293B"/><rect x="17" y="19" width="10" height="1" fill="#1E293B"/></g>
+<text x="35" y="25" fill="#001F6B" font-family="Tahoma,Verdana,sans-serif" font-size="13" font-weight="700">Riftevora.exe — League Artwork &amp; Mod Library</text>
+<text x="34" y="24" fill="#FFFFFF" font-family="Tahoma,Verdana,sans-serif" font-size="13" font-weight="700">Riftevora.exe — League Artwork &amp; Mod Library</text>
+<g shape-rendering="crispEdges"><rect x="420" y="11" width="86" height="16" fill="#002D8A"/><rect x="421" y="12" width="84" height="14" fill="#1745A3"/></g><text x="463" y="23" text-anchor="middle" fill="#BAE6FD" font-family="Consolas,'Courier New',monospace" font-size="10" font-weight="700">v3.1.0 ZIP</text>
+<g shape-rendering="crispEdges">
+  <rect x="22" y="48" width="550" height="72" fill="#7F9DB9"/>
+  <rect x="23" y="49" width="548" height="70" fill="#0B1324"/>
+  <!-- Split skin comparison mini-cards -->
+  <rect x="33" y="57" width="64" height="54" fill="#1E293B"/>
+  <rect x="35" y="59" width="60" height="36" fill="#1D4ED8"/>
+  <rect x="35" y="59" width="60" height="10" fill="#38BDF8"/>
+  <rect x="35" y="97" width="40" height="6" fill="#FACC15"/>
+  <rect x="103" y="57" width="64" height="54" fill="#1E293B"/>
+  <rect x="105" y="59" width="60" height="36" fill="#7C3AED"/>
+  <rect x="105" y="59" width="60" height="10" fill="#C084FC"/>
+  <rect x="105" y="97" width="44" height="6" fill="#4ADE80"/>
+  <!-- VS badge -->
+  <rect x="91" y="75" width="18" height="16" fill="#FACC15"/>
+</g>
+<text x="100" y="87" text-anchor="middle" fill="#0F172A" font-family="Consolas,'Courier New',monospace" font-size="9.5" font-weight="700">VS</text>
+<text x="182" y="74" fill="#FACC15" font-family="Consolas,'Courier New',monospace" font-size="11.5" font-weight="700">CATALOG // 173 CHAMPIONS</text>
+<text x="182" y="94" fill="#E2E8F0" font-family="Consolas,'Courier New',monospace" font-size="11">SKINS: 2,121  ·  CHROMAS: 7,119</text>
+<text x="182" y="111" fill="#4ADE80" font-family="Consolas,'Courier New',monospace" font-size="10.5">MOD LIBRARY: INTEGRITY &amp; LTK SYNC</text>
+
+<text x="22" y="158" fill="#0B2559" font-family="Tahoma,Verdana,sans-serif" font-size="22" font-weight="700">Riftevora</text>
+<text x="22" y="184" fill="#1E293B" font-family="Tahoma,Verdana,sans-serif" font-size="13">Free Windows companion for exploring League artwork,</text>
+<text x="22" y="204" fill="#475569" font-family="Tahoma,Verdana,sans-serif" font-size="13">side-by-side skin comparison &amp; safe mod management.</text>
+<g shape-rendering="crispEdges"><rect x="22" y="236" width="56" height="22" fill="#7F9DB9"/><rect x="23" y="237" width="54" height="20" fill="#FFFFFF"/><rect x="24" y="238" width="52" height="18" fill="#F4F2E8"/><rect x="24" y="238" width="4" height="18" fill="#0A5CE8"/></g><text x="33" y="251" fill="#1E293B" font-family="Consolas,'Courier New',monospace" font-size="11" font-weight="700">C#</text><g shape-rendering="crispEdges"><rect x="86" y="236" width="56" height="22" fill="#7F9DB9"/><rect x="87" y="237" width="54" height="20" fill="#FFFFFF"/><rect x="88" y="238" width="52" height="18" fill="#F4F2E8"/><rect x="88" y="238" width="4" height="18" fill="#7C3AED"/></g><text x="97" y="251" fill="#1E293B" font-family="Consolas,'Courier New',monospace" font-size="11" font-weight="700">.NET</text><g shape-rendering="crispEdges"><rect x="150" y="236" width="78" height="22" fill="#7F9DB9"/><rect x="151" y="237" width="76" height="20" fill="#FFFFFF"/><rect x="152" y="238" width="74" height="18" fill="#F4F2E8"/><rect x="152" y="238" width="4" height="18" fill="#CA8A04"/></g><text x="161" y="251" fill="#1E293B" font-family="Consolas,'Courier New',monospace" font-size="11" font-weight="700">LTK Mods</text><g shape-rendering="crispEdges"><rect x="236" y="236" width="71" height="22" fill="#7F9DB9"/><rect x="237" y="237" width="69" height="20" fill="#FFFFFF"/><rect x="238" y="238" width="67" height="18" fill="#F4F2E8"/><rect x="238" y="238" width="4" height="18" fill="#EA580C"/></g><text x="247" y="251" fill="#1E293B" font-family="Consolas,'Courier New',monospace" font-size="11" font-weight="700">TR / EN</text>
+<g shape-rendering="crispEdges"><rect x="442" y="232" width="130" height="28" fill="#003C74"/><rect x="443" y="233" width="128" height="26" fill="url(#rf_xpbtn)"/><rect x="443" y="233" width="128" height="2" fill="#FFFFFF"/><rect x="443" y="257" width="128" height="2" fill="#C4BFA8"/><rect x="445" y="235" width="124" height="1" fill="#FACC15" fill-opacity="0.55"/></g><text x="507" y="250" text-anchor="middle" fill="#0B2559" font-family="Tahoma,Verdana,sans-serif" font-size="11.5" font-weight="700">View Repo →</text>
+</svg>

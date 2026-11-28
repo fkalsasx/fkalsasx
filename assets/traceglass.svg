@@ -1,21 +1,151 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="258" viewBox="0 0 1200 258" role="img" aria-labelledby="title desc">
-<title id="title">Traceglass — see the whole request</title><desc id="desc">A local HAR workbench with waterfalls, comparisons, sanitized exports, and a zero-dependency CLI. Animated request waterfall.</desc>
-<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#141c20"/><stop offset="1" stop-color="#101619"/></linearGradient><linearGradient id="beam"><stop stop-color="#a7f3d0" stop-opacity="0"/><stop offset="1" stop-color="#a7f3d0" stop-opacity=".4"/></linearGradient></defs>
-<style>text{font-family:Arial,Helvetica,sans-serif}.scan{animation:scan 7s ease-in-out infinite}.bar{animation:bar 5s ease-in-out infinite}.b2{animation-delay:-1s}.b3{animation-delay:-2s}@keyframes scan{0%,100%{transform:translateX(0);opacity:0}15%,85%{opacity:.6}90%{transform:translateX(290px)}}@keyframes bar{0%,100%{opacity:.45}45%,65%{opacity:1}}@media(prefers-reduced-motion:reduce){.scan,.bar{animation:none}.scan{opacity:0}}</style>
-<rect x="1" y="1" width="1198" height="256" rx="18" fill="url(#bg)" stroke="#2b383d"/>
-<text x="38" y="42" fill="#8baba0" font-size="12" letter-spacing="2.5">01 / DEVELOPER TOOLS</text>
-<text x="38" y="95" fill="#f0f2eb" font-size="38" font-weight="700" letter-spacing="-1.5">Traceglass</text>
-<text x="38" y="132" fill="#b8d0c5" font-size="22">See the whole request.</text>
-<text x="38" y="170" fill="#94a9a1" font-size="18">HAR analysis. Clear waterfalls. Before / after comparisons.</text>
-<text x="38" y="217" fill="#b7d9ca" font-size="12" letter-spacing="1.6">JAVASCRIPT <tspan fill="#4f7464"> / </tspan> LOCAL-FIRST <tspan fill="#4f7464"> / </tspan> ZERO DEPENDENCIES</text>
-<g transform="translate(792 39)">
-<rect width="365" height="180" rx="10" fill="#0d1418" stroke="#2e3d41"/>
-<circle cx="17" cy="16" r="3" fill="#668c7e"/><circle cx="29" cy="16" r="3" fill="#3a5149"/><circle cx="41" cy="16" r="3" fill="#3a5149"/>
-<text x="345" y="21" text-anchor="end" fill="#708c81" font-size="10" letter-spacing="1">NETWORK / TIMELINE</text>
-<path d="M16 33H349M76 44V164M143 44V164M210 44V164M277 44V164M344 44V164" stroke="#21302e" stroke-width="1"/>
-<g fill="#829c91" font-size="10"><text x="17" y="64">GET</text><text x="17" y="88">GET</text><text x="17" y="112">POST</text><text x="17" y="136">GET</text><text x="17" y="160">GET</text></g>
-<g fill="#97dfc2"><rect class="bar" x="77" y="54" width="64" height="11" rx="3"/><rect class="bar b2" x="109" y="78" width="108" height="11" rx="3"/><rect class="bar b3" x="155" y="102" width="148" height="11" rx="3"/><rect class="bar" x="209" y="126" width="75" height="11" rx="3"/><rect class="bar b2" x="269" y="150" width="59" height="11" rx="3"/></g>
-<rect class="scan" x="59" y="42" width="18" height="126" fill="url(#beam)"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="252" viewBox="0 0 1200 252" role="img" aria-labelledby="t d">
+<title id="t">Traceglass — Local HAR Workbench</title>
+<desc id="d">See the whole request. A local HAR workbench with waterfalls, before/after comparisons, sanitized exports and a zero-dependency CLI.</desc>
+<defs>
+  <linearGradient id="tg_title" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#3B8AFF"/>
+    <stop offset="12%" stop-color="#0A5CE8"/>
+    <stop offset="55%" stop-color="#0050DF"/>
+    <stop offset="88%" stop-color="#0044C6"/>
+    <stop offset="100%" stop-color="#003399"/>
+  </linearGradient>
+  <linearGradient id="tg_btn_blue" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#6EB0FF"/>
+    <stop offset="50%" stop-color="#1E6BF2"/>
+    <stop offset="100%" stop-color="#0B44B8"/>
+  </linearGradient>
+  <linearGradient id="tg_btn_red" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FF9B85"/>
+    <stop offset="48%" stop-color="#E54328"/>
+    <stop offset="100%" stop-color="#B01D0B"/>
+  </linearGradient>
+  <linearGradient id="tg_start" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#6DD060"/>
+    <stop offset="15%" stop-color="#3FB035"/>
+    <stop offset="55%" stop-color="#2F9E26"/>
+    <stop offset="92%" stop-color="#22801B"/>
+    <stop offset="100%" stop-color="#196414"/>
+  </linearGradient>
+  <linearGradient id="tg_taskbar" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#4A95F8"/>
+    <stop offset="14%" stop-color="#2462DC"/>
+    <stop offset="85%" stop-color="#1F56C7"/>
+    <stop offset="100%" stop-color="#153E99"/>
+  </linearGradient>
+  <linearGradient id="tg_tray" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#29AEF5"/>
+    <stop offset="18%" stop-color="#138FE4"/>
+    <stop offset="88%" stop-color="#0D7CD0"/>
+    <stop offset="100%" stop-color="#0A64AD"/>
+  </linearGradient>
+  <linearGradient id="tg_xpbtn" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFFFFF"/>
+    <stop offset="55%" stop-color="#F2F0E8"/>
+    <stop offset="100%" stop-color="#D9D5C5"/>
+  </linearGradient>
+  <linearGradient id="tg_sidebar" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#7AA1E6"/>
+    <stop offset="100%" stop-color="#6375D6"/>
+  </linearGradient>
+</defs>
+<style>
+  .wfbar{animation:wf 3.4s steps(4) infinite}
+  @keyframes wf{0%,100%{opacity:1}50%{opacity:0.75}}
+  @media(prefers-reduced-motion:reduce){.wfbar{animation:none}}
+</style>
+<g shape-rendering="crispEdges">
+<rect x="8" y="10" width="1188" height="238" fill="#00143D" fill-opacity="0.38"/>
+<rect x="8" y="4" width="1180" height="240" fill="#0044C6"/>
+<rect x="6" y="6" width="1184" height="238" fill="#0044C6"/>
+<rect x="4" y="8" width="1188" height="236" fill="#0044C6"/>
+<rect x="6" y="6" width="1184" height="237" fill="#0A5CE8"/>
+<rect x="8" y="5" width="1180" height="2" fill="#82C0FF"/>
+<rect x="8" y="6" width="1180" height="2" fill="url(#tg_title)"/>
+<rect x="6" y="8" width="1184" height="26" fill="url(#tg_title)"/>
+<rect x="7" y="34" width="1182" height="207" fill="#ECE9D8"/>
+<rect x="7" y="34" width="1182" height="1" fill="#002D8A"/>
+<rect x="1118" y="9" width="20" height="20" fill="#FFFFFF"/>
+<rect x="1119" y="10" width="18" height="18" fill="url(#tg_btn_blue)"/>
+<rect x="1123" y="22" width="8" height="3" fill="#FFFFFF"/>
+<rect x="1142" y="9" width="20" height="20" fill="#FFFFFF"/>
+<rect x="1143" y="10" width="18" height="18" fill="url(#tg_btn_blue)"/>
+<rect x="1146" y="13" width="12" height="3" fill="#FFFFFF"/>
+<rect x="1146" y="16" width="2" height="8" fill="#FFFFFF"/>
+<rect x="1156" y="16" width="2" height="8" fill="#FFFFFF"/>
+<rect x="1146" y="23" width="12" height="2" fill="#FFFFFF"/>
+<rect x="1166" y="9" width="20" height="20" fill="#FFFFFF"/>
+<rect x="1167" y="10" width="18" height="18" fill="url(#tg_btn_red)"/>
+<rect x="1171" y="14" width="3" height="2" fill="#FFFFFF"/>
+<rect x="1178" y="14" width="3" height="2" fill="#FFFFFF"/>
+<rect x="1172" y="15" width="3" height="2" fill="#FFFFFF"/>
+<rect x="1177" y="15" width="3" height="2" fill="#FFFFFF"/>
+<rect x="1173" y="16" width="3" height="2" fill="#FFFFFF"/>
+<rect x="1176" y="16" width="3" height="2" fill="#FFFFFF"/>
+<rect x="1174" y="17" width="3" height="2" fill="#FFFFFF"/>
+<rect x="1175" y="17" width="3" height="2" fill="#FFFFFF"/>
+<rect x="1175" y="18" width="3" height="2" fill="#FFFFFF"/>
+<rect x="1174" y="18" width="3" height="2" fill="#FFFFFF"/>
+<rect x="1176" y="19" width="3" height="2" fill="#FFFFFF"/>
+<rect x="1173" y="19" width="3" height="2" fill="#FFFFFF"/>
+<rect x="1177" y="20" width="3" height="2" fill="#FFFFFF"/>
+<rect x="1172" y="20" width="3" height="2" fill="#FFFFFF"/>
+<rect x="1178" y="21" width="3" height="2" fill="#FFFFFF"/>
+<rect x="1171" y="21" width="3" height="2" fill="#FFFFFF"/>
 </g>
-<text x="1157" y="43" fill="#a7f3d0" font-size="22" text-anchor="end">↗</text>
+<g shape-rendering="crispEdges" >
+<rect x="12" y="12" width="16" height="1" fill="#0F172A"/>
+<rect x="12" y="13" width="1" height="1" fill="#0F172A"/>
+<rect x="13" y="13" width="14" height="1" fill="#2563EB"/>
+<rect x="27" y="13" width="1" height="1" fill="#0F172A"/>
+<rect x="12" y="14" width="16" height="1" fill="#0F172A"/>
+<rect x="12" y="15" width="1" height="1" fill="#0F172A"/>
+<rect x="13" y="15" width="14" height="1" fill="#111827"/>
+<rect x="27" y="15" width="1" height="1" fill="#0F172A"/>
+<rect x="12" y="16" width="1" height="1" fill="#0F172A"/>
+<rect x="13" y="16" width="1" height="1" fill="#111827"/>
+<rect x="14" y="16" width="2" height="1" fill="#4ADE80"/>
+<rect x="16" y="16" width="11" height="1" fill="#111827"/>
+<rect x="27" y="16" width="1" height="1" fill="#0F172A"/>
+<rect x="12" y="17" width="1" height="1" fill="#0F172A"/>
+<rect x="13" y="17" width="2" height="1" fill="#111827"/>
+<rect x="15" y="17" width="2" height="1" fill="#4ADE80"/>
+<rect x="17" y="17" width="10" height="1" fill="#111827"/>
+<rect x="27" y="17" width="1" height="1" fill="#0F172A"/>
+<rect x="12" y="18" width="1" height="1" fill="#0F172A"/>
+<rect x="13" y="18" width="1" height="1" fill="#111827"/>
+<rect x="14" y="18" width="2" height="1" fill="#4ADE80"/>
+<rect x="16" y="18" width="2" height="1" fill="#111827"/>
+<rect x="18" y="18" width="4" height="1" fill="#F8FAFC"/>
+<rect x="22" y="18" width="5" height="1" fill="#111827"/>
+<rect x="27" y="18" width="1" height="1" fill="#0F172A"/>
+<rect x="12" y="19" width="1" height="1" fill="#0F172A"/>
+<rect x="13" y="19" width="14" height="1" fill="#111827"/>
+<rect x="27" y="19" width="1" height="1" fill="#0F172A"/>
+<rect x="12" y="20" width="1" height="1" fill="#0F172A"/>
+<rect x="13" y="20" width="14" height="1" fill="#111827"/>
+<rect x="27" y="20" width="1" height="1" fill="#0F172A"/>
+<rect x="12" y="21" width="1" height="1" fill="#0F172A"/>
+<rect x="13" y="21" width="14" height="1" fill="#111827"/>
+<rect x="27" y="21" width="1" height="1" fill="#0F172A"/>
+<rect x="12" y="22" width="16" height="1" fill="#0F172A"/>
+</g>
+<text x="35" y="25" fill="#001F6B" font-family="Tahoma,Verdana,sans-serif" font-size="13" font-weight="700">traceglass.exe — Local HAR Network Workbench</text>
+<text x="34" y="24" fill="#FFFFFF" font-family="Tahoma,Verdana,sans-serif" font-size="13" font-weight="700">traceglass.exe — Local HAR Network Workbench</text>
+
+    <g shape-rendering="crispEdges">
+      <rect x="24" y="48" width="376" height="180" fill="#7F9DB9"/>
+      <rect x="25" y="49" width="374" height="178" fill="#FFFFFF"/>
+      <rect x="25" y="49" width="374" height="24" fill="#ECE9D8"/>
+      <rect x="25" y="72" width="374" height="1" fill="#ACA899"/>
+    </g>
+    <text x="34" y="65" fill="#1E293B" font-family="Tahoma,Verdana,sans-serif" font-size="11" font-weight="700">Request</text>
+    <text x="178" y="65" fill="#1E293B" font-family="Tahoma,Verdana,sans-serif" font-size="11" font-weight="700">Status</text>
+    <text x="234" y="65" fill="#1E293B" font-family="Tahoma,Verdana,sans-serif" font-size="11" font-weight="700">Waterfall Timeline</text>
+    <g shape-rendering="crispEdges"><rect x="26" y="76" width="372" height="27" fill="#F8FAFC"/><rect x="246" y="83" width="44" height="12" fill="#22C55E" class="wfbar"/><rect x="246" y="83" width="44" height="3" fill="#FFFFFF" fill-opacity="0.35"/></g><text x="34" y="93" fill="#0F172A" font-family="Consolas,monospace" font-size="10.5">GET  /index.html</text><text x="180" y="93" fill="#15803D" font-family="Consolas,monospace" font-size="10.5" font-weight="700">200</text><g shape-rendering="crispEdges"><rect x="26" y="105" width="372" height="27" fill="#EEF4FF"/><rect x="264" y="112" width="92" height="12" fill="#3B82F6" class="wfbar"/><rect x="264" y="112" width="92" height="3" fill="#FFFFFF" fill-opacity="0.35"/></g><text x="34" y="122" fill="#0F172A" font-family="Consolas,monospace" font-size="10.5">GET  /app.bundle</text><text x="180" y="122" fill="#15803D" font-family="Consolas,monospace" font-size="10.5" font-weight="700">200</text><g shape-rendering="crispEdges"><rect x="26" y="134" width="372" height="27" fill="#F8FAFC"/><rect x="298" y="141" width="76" height="12" fill="#0EA5E9" class="wfbar"/><rect x="298" y="141" width="76" height="3" fill="#FFFFFF" fill-opacity="0.35"/></g><text x="34" y="151" fill="#0F172A" font-family="Consolas,monospace" font-size="10.5">POST /api/session</text><text x="180" y="151" fill="#15803D" font-family="Consolas,monospace" font-size="10.5" font-weight="700">201</text><g shape-rendering="crispEdges"><rect x="26" y="163" width="372" height="27" fill="#EEF4FF"/><rect x="328" y="170" width="62" height="12" fill="#F59E0B" class="wfbar"/><rect x="328" y="170" width="62" height="3" fill="#FFFFFF" fill-opacity="0.35"/></g><text x="34" y="180" fill="#0F172A" font-family="Consolas,monospace" font-size="10.5">GET  /api/diff</text><text x="180" y="180" fill="#15803D" font-family="Consolas,monospace" font-size="10.5" font-weight="700">200</text><g shape-rendering="crispEdges"><rect x="26" y="192" width="372" height="27" fill="#F8FAFC"/><rect x="356" y="199" width="42" height="12" fill="#8B5CF6" class="wfbar"/><rect x="356" y="199" width="42" height="3" fill="#FFFFFF" fill-opacity="0.35"/></g><text x="34" y="209" fill="#0F172A" font-family="Consolas,monospace" font-size="10.5">GET  /export.har</text><text x="180" y="209" fill="#15803D" font-family="Consolas,monospace" font-size="10.5" font-weight="700">200</text>
+<text x="424" y="68" fill="#0A5CE8" font-family="Consolas,monospace" font-size="11.5" font-weight="700">DEVELOPER TOOL · LIVE WEB DEMO + CLI</text>
+<text x="424" y="102" fill="#0B2559" font-family="Tahoma,Verdana,sans-serif" font-size="27" font-weight="700">Traceglass</text>
+<text x="424" y="132" fill="#1E293B" font-family="Tahoma,Verdana,sans-serif" font-size="14">See the whole request — right in your browser or terminal.</text>
+<text x="424" y="154" fill="#475569" font-family="Tahoma,Verdana,sans-serif" font-size="13">Local HAR waterfall explorer with before/after request diffs, sanitized sharing &amp; zero dependencies.</text>
+<g shape-rendering="crispEdges"><rect x="424" y="176" width="88" height="22" fill="#7F9DB9"/><rect x="425" y="177" width="86" height="20" fill="#FFFFFF"/><rect x="426" y="178" width="84" height="18" fill="#F4F2E8"/><rect x="426" y="178" width="4" height="18" fill="#CA8A04"/></g><text x="435" y="191" fill="#1E293B" font-family="Consolas,monospace" font-size="11" font-weight="700">JavaScript</text><g shape-rendering="crispEdges"><rect x="520" y="176" width="95" height="22" fill="#7F9DB9"/><rect x="521" y="177" width="93" height="20" fill="#FFFFFF"/><rect x="522" y="178" width="91" height="18" fill="#F4F2E8"/><rect x="522" y="178" width="4" height="18" fill="#0A5CE8"/></g><text x="531" y="191" fill="#1E293B" font-family="Consolas,monospace" font-size="11" font-weight="700">Local-First</text><g shape-rendering="crispEdges"><rect x="623" y="176" width="81" height="22" fill="#7F9DB9"/><rect x="624" y="177" width="79" height="20" fill="#FFFFFF"/><rect x="625" y="178" width="77" height="18" fill="#F4F2E8"/><rect x="625" y="178" width="4" height="18" fill="#16A34A"/></g><text x="634" y="191" fill="#1E293B" font-family="Consolas,monospace" font-size="11" font-weight="700">Zero-Deps</text><g shape-rendering="crispEdges"><rect x="712" y="176" width="74" height="22" fill="#7F9DB9"/><rect x="713" y="177" width="72" height="20" fill="#FFFFFF"/><rect x="714" y="178" width="70" height="18" fill="#F4F2E8"/><rect x="714" y="178" width="4" height="18" fill="#7C3AED"/></g><text x="723" y="191" fill="#1E293B" font-family="Consolas,monospace" font-size="11" font-weight="700">HAR Diff</text>
+<g shape-rendering="crispEdges"><rect x="1010" y="192" width="162" height="30" fill="#003C74"/><rect x="1011" y="193" width="160" height="28" fill="url(#tg_xpbtn)"/><rect x="1011" y="193" width="160" height="2" fill="#FFFFFF"/><rect x="1011" y="219" width="160" height="2" fill="#C4BFA8"/></g><text x="1091" y="211" text-anchor="middle" fill="#0B2559" font-family="Tahoma,Verdana,sans-serif" font-size="11.5" font-weight="700">Open Traceglass →</text>
 </svg>

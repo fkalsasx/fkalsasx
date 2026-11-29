@@ -195,9 +195,9 @@
     <rect x="449" y="423" width="14" height="14" fill="#2EE03B"/><rect x="449" y="423" width="14" height="4" fill="#8BFF8F"/>
   </g>
 </g>
-<text x="805" y="434" text-anchor="middle" fill="#0B2559" font-family="Consolas,'Courier New',monospace" font-size="11" font-weight="700">REPOS: 7 PUB</text>
+<text x="805" y="434" text-anchor="middle" fill="#0B2559" font-family="Consolas,'Courier New',monospace" font-size="11" font-weight="700">REPOS: 9 PUB</text>
 <text x="945" y="434" text-anchor="middle" fill="#14532D" font-family="Consolas,'Courier New',monospace" font-size="11" font-weight="700">RELEASES: 5 LIVE</text>
-<text x="1080" y="434" text-anchor="middle" fill="#9A3412" font-family="Consolas,'Courier New',monospace" font-size="11" font-weight="700">STARS: 6 ★</text>
+<text x="1080" y="434" text-anchor="middle" fill="#9A3412" font-family="Consolas,'Courier New',monospace" font-size="11" font-weight="700">STARS: 7 ★</text>
 <g shape-rendering="crispEdges">
   <rect x="0" y="480" width="1200" height="40" fill="url(#hero_taskbar)"/>
   <rect x="0" y="480" width="1200" height="2" fill="#68B0FF"/>

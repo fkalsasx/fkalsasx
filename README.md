@@ -1,1 +1,1 @@
-"Every choice is a renunciation." — André Gide
+"𝙴𝚟𝚎𝚛𝚢 𝚌𝚑𝚘𝚒𝚌𝚎 𝚒𝚜 𝚊 𝚛𝚎𝚗𝚞𝚗𝚌𝚒𝚊𝚝𝚒𝚘𝚗." — 𝙰𝚗𝚍𝚛é 𝙶𝚒𝚍𝚎

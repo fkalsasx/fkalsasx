@@ -1,49 +1,16 @@
-<div align="center">
+### Projects
 
-<img src="assets/hero.svg" width="100%" alt="Fkalsasx — Windows XP Pixel Desktop. Independent developer in Türkiye building Windows security software, local-first developer tools, and pixel games." />
-
-<p align="center">
-<a href="https://github.com/fkalsasx?tab=repositories"><img src="assets/btn-repos.svg" width="24.8%" alt="C:\Projects — Explore All Repositories" /></a><a href="https://github.com/fkalsasx/AegisCore/releases/latest"><img src="assets/btn-aegiscore.svg" width="24.8%" alt="AegisCore — Download Latest Windows .exe" /></a><a href="https://fkalsasx.github.io/traceglass/"><img src="assets/btn-traceglass.svg" width="24.8%" alt="Traceglass — Try Live Web Demo" /></a><a href="mailto:fkalsasx@gmail.com"><img src="assets/btn-contact.svg" width="24.8%" alt="Mail — Get in Touch" /></a>
-</p>
-
-</div>
-
-### `C:\Users\Fkalsasx\Featured_Software>`
-
-<p align="center">
-<a href="https://github.com/fkalsasx/AegisCore"><img src="assets/aegiscore.svg" width="100%" alt="AegisCore Endpoint Security — Zero-dependency polyglot Windows endpoint protection with C# .NET 8, Python SuperLX/VORTEX, C++/Rust modules, and standalone .exe installer." /></a>
-</p>
-
-<p align="center">
-<a href="https://github.com/fkalsasx/traceglass"><img src="assets/traceglass.svg" width="100%" alt="Traceglass — Local HAR workbench with waterfalls, before/after diffs, sanitized exports, and a zero-dependency CLI." /></a>
-</p>
-
-<p align="center">
-<a href="https://github.com/fkalsasx/CrashGuard-Engine"><img src="assets/crashguard.svg" width="49.8%" alt="CrashGuard Engine — Windows game integrity scanning, crash analysis, and safe recovery." /></a><a href="https://github.com/fkalsasx/mimo-and-the-bloombop"><img src="assets/mimo.svg" width="49.8%" alt="Mimo and the Bloombop — Turkish and English pixel-art echo-puzzle adventure for Windows." /></a>
-</p>
-
-### `C:\Users\Fkalsasx\Desktop_and_Web_Apps>`
-
-<p align="center">
-<a href="https://github.com/fkalsasx/riftevora"><img src="assets/riftevora.svg" width="49.8%" alt="Riftevora — Free Windows companion for exploring League of Legends artwork, comparing skins, and managing community mod packages." /></a><a href="https://github.com/fkalsasx/veskoryn"><img src="assets/veskoryn.svg" width="49.8%" alt="Veskoryn — Browser-playable Xash3D FWGS / CS16Client experience with a classic menu, live server browser, and local caching." /></a>
-</p>
-
-### `C:\WINDOWS\system32\taskmgr.exe`
-
-<p align="center">
-<img src="assets/telemetry.svg" width="100%" alt="Windows Task Manager — Live GitHub engineering telemetry, polyglot language footprint, and shipped release versions." />
-</p>
-
-### `C:\WINDOWS\system32\sysdm.cpl`
-
-<p align="center">
-<img src="assets/toolkit.svg" width="100%" alt="System Properties — Fkalsasx Toolkit: Windows Engineering, Security & Native, Web & Dev Tools, Games & Delivery." />
-</p>
-
-<p align="center">
-<img src="assets/signature.svg" width="100%" alt="Designed with intent. Built to be used." />
-</p>
-
-<div align="center">
-<sub>English · <a href="README.tr.md">Türkçe</a> · Auto-synced via GitHub Actions</sub>
-</div>
+- [ghost-code-overlay](https://github.com/fkalsasx/ghost-code-overlay) — OBS & screen-share invisible inline code teleprompter for Windows (.NET 8 WPF).
+- [ios5-on-android](https://github.com/fkalsasx/ios5-on-android) — Apple iOS 5.1.1 running natively on Redmi 8 via ARM64 qemu-ios and Termux:X11.
+- [SabioOS-Desktop](https://github.com/fkalsasx/SabioOS-Desktop) — Desktop OS with Argon2id+ChaCha20 panic lock, RAM-only E2EE P2P chat, and Tor routing.
+- [SabioKernel](https://github.com/fkalsasx/SabioKernel) — Bare-metal no_std x86_64 Rust OS kernel with double-buffered desktop, VFS, and BIOS+UEFI ISO.
+- [SabioOS-Rust](https://github.com/fkalsasx/SabioOS-Rust) — Compiled Rust 90Hz OpenGL ES 3.0 mobile OS shell and 8 native apps on hardened Android 14.
+- [SabioOS](https://github.com/fkalsasx/SabioOS) — Reproducible AMOLED Obsidian Android 14 TrebleDroid GSI (SELinux Enforcing).
+- [tokentrip](https://github.com/fkalsasx/tokentrip) — Zero-dependency local circuit breaker, secret firewall, tool-call guard, cost meter, and prompt cache for AI coding agents.
+- [reporay](https://github.com/fkalsasx/reporay) — Zero-dependency codebase architecture analyzer, dependency graph, and blast-radius simulator.
+- [AegisCore](https://github.com/fkalsasx/AegisCore) — Zero-dependency polyglot Windows endpoint protection and real-time threat defense.
+- [CrashGuard-Engine](https://github.com/fkalsasx/CrashGuard-Engine) — Windows game integrity checks, crash analysis, and safer recovery with a read-only-first workflow.
+- [mimo-and-the-bloombop](https://github.com/fkalsasx/mimo-and-the-bloombop) — Turkish/English pixel-art echo-puzzle adventure for Windows.
+- [riftevora](https://github.com/fkalsasx/riftevora) — Windows companion for browsing League of Legends artwork, comparing skins, and managing mod packages.
+- [veskoryn](https://github.com/fkalsasx/veskoryn) — Browser-playable Xash3D FWGS / CS16Client with classic menu, server browser, and local caching.
+- [traceglass](https://github.com/fkalsasx/traceglass) — Local HAR workbench with waterfalls, before/after comparisons, sanitized exports, and a zero-dependency CLI.
